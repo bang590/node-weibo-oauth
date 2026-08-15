@@ -1,0 +1,12 @@
+{
+  "name": "node-weibo-oauth",
+  "version": "0.0.1",
+  "description": "微博nodejs库，目前支持新浪微博",
+  "scripts": {
+    "start": "node example/app.js"
+  },
+  "dependencies": {
+    "express": "2.5.11",
+    "ejs": "0.4.1"
+  }
+}
